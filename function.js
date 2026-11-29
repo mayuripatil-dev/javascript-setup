@@ -13,6 +13,7 @@ console.log("M");
 }
 //function = fun
 //function.js
+//fun
 
 //fuction
 //function in javascript
