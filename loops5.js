@@ -14,6 +14,7 @@ coding.forEach(  function (val){
 coding.forEach( (item) => {
     console.log(item);
 })
+//loops5.js
 
 //5th type of loop
 
