@@ -12,6 +12,7 @@ const b = 20
 
 console.log("INNER: ",a);
 }
+//scopes
 
 
 
