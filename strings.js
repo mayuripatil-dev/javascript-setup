@@ -9,6 +9,7 @@ const gamename = new String('mayurii')
 console.log (gamename[0]);
 console.log(gamename.__proto__);
 //strings.js
+//strings
 
 console.log(gamename.length);
 console.log(gamename.toUpperCase());
