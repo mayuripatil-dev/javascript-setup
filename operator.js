@@ -10,7 +10,7 @@
    //"33"= 33
    //"33abc" = NaN
    //"true" = 1
-   //"false" =0
+   //"false" =0//operator
     
    let isLoggedIn  = "mayuri"
 
