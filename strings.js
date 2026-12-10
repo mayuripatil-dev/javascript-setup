@@ -3,7 +3,7 @@
 //   console.log(name + repocount+"value");  -->old method of syntax
 
 console.log(`Hello my name is ${name} and my repo count is ${repocount}`);  //new method of syntax
- 
+ //strings
 const gamename = new String('mayurii')
 
 console.log (gamename[0]);
