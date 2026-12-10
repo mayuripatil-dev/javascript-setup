@@ -2,6 +2,7 @@
 // Object.create
 //object literals
 const mySym = Symbol("Key1") //syntax for keys and symbols
+//objects.js
 
 const jsUser ={
     name: "Mayuri",
