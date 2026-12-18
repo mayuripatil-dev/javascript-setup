@@ -10,7 +10,7 @@ let accountState
 accountEmail = "hc@hc.com"
 accountPassword = "21212121"
 accoountCity = "Bengualuru"
-
+//variables
 //Account ID
 console.log(accountId);
 
