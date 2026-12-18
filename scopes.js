@@ -10,6 +10,7 @@ if (true){
 const b = 20
 // var c =30
 //scopes
+//scope
 
 console.log("INNER: ",a);
 }
