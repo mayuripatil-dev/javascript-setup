@@ -15,6 +15,7 @@ if (userEmail.length === 0){
 }
 //truthy.js
 // truthy.js
+//trushy
 
 // it defines truth value of functions
 // const emptyObj = {}
