@@ -15,7 +15,7 @@ const hundreds = 1000000
 console.log(hundreds.toLocaleString('en-IN'));
 
 //++++++++++++++++++++++++++++......MATHS.......++++++++++++++++++++++++++//
-
+//num
 //Add,Sub,Multiply,Div
 console.log(Math);
 console.log(Math.abs(-4)); // [-] becomes [+]
