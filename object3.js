@@ -14,7 +14,7 @@ console.log(instructor);
 const navbar = ({company}) => {
 
 }
-
+//obj3
 navbar (company="mayuri");
 
 //Api's
