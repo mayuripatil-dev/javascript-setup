@@ -14,6 +14,7 @@ const myTotal = myNums.reduce((acc,curr) => acc+curr,0)
 console.log(myTotal);
 //loops9.js
 //loops9
+//loops9
 const shoppingCart =[
     {
         itemName: "js course",
