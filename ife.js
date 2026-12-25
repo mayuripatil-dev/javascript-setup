@@ -11,6 +11,7 @@
     console.log(`DB CONNECTED TWO ${name}`);
 })('mayuri')
 //ife in javascript
+// ife
 
 // IFE =immediately invoked functions
 //ife
