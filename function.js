@@ -16,6 +16,7 @@ console.log("M");
 //fun
 
 //function
+//function
 
 //fuction
 //function in javascript
