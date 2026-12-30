@@ -9,7 +9,7 @@ console.log(myArr[1]);
 //arrays.js
 // Arrays.js
 // Array methods
- 
+ //arr
 myArr.push(6)   //push is used to add values even if it is not mentioned as u can see here
 myArr.push(7)
 myArr.pop()  //pop is used to remove last value
