@@ -14,7 +14,7 @@ console.log(gamename.__proto__);
 console.log(gamename.length);
 console.log(gamename.toUpperCase());
 //strings
-
+//strings
 console.log(gamename.charAt(2));
 console.log(gamename.indexOf('t'));
 
