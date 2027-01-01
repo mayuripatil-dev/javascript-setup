@@ -17,7 +17,7 @@ console.log("INNER: ",a);
 //scopes
 //scopes
 //scopes
-
+//scopes
 
 
 // console.log(a);
